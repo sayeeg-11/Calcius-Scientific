@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calcius Hybrid Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator-wrapper">
+    <!-- Title -->
+    <h1 class="text-center">Calcius Scientific</h1>
+
+    <div class="calculator">
+      <!-- Display -->
+      <div class="row">
+        <input type="text" class="display" readonly>
+      </div>
+
+      <!-- Control Row: Toggle Scientific Mode & Clear -->
+      <div class="row control-row">
+        <button class="button toggle-scientific">Switch Mode</button>
+        <button class="button bg-red">C</button>
+      </div>
+
+      <!-- Memory Buttons -->
+      <div class="row memory-row">
+        <button class="button memory">M+</button>
+        <button class="button memory">M-</button>
+        <button class="button memory">MR</button>
+        <button class="button memory">MC</button>
+      </div>
+
+      <!-- Scientific Buttons (Hidden by default) -->
+      <div class="scientific-buttons hidden">
+        <button class="button func">sin</button>
+        <button class="button func">cos</button>
+        <button class="button func">tan</button>
+        <button class="button func">√</button>
+        <button class="button func">ln</button>
+        <button class="button func">log</button>
+        <button class="button func">^</button>
+        <button class="button func">(</button>
+        <button class="button func">)</button>
+        <button class="button func">π</button>
+        <button class="button func">e</button>
+        <button class="button func">!</button>
+      </div>
+
+      <!-- Number and Operator Buttons -->
+      <div class="buttons number-buttons">
+        <button class="button">7</button>
+        <button class="button">8</button>
+        <button class="button">9</button>
+        <button class="button operator">/</button>
+
+        <button class="button">4</button>
+        <button class="button">5</button>
+        <button class="button">6</button>
+        <button class="button operator">*</button>
+
+        <button class="button">1</button>
+        <button class="button">2</button>
+        <button class="button">3</button>
+        <button class="button operator">-</button>
+
+        <button class="button">0</button>
+        <button class="button">.</button>
+        <button class="button equal">=</button>
+        <button class="button operator">+</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
