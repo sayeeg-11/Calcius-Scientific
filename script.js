@@ -22,11 +22,11 @@ function parseExpression(expr) {
     .replace(/√\(/g, 'Math.sqrt(')
     .replace(/\^/g, '**')
     .replace(/(\d+)!/g, 'factorial($1)') // handles integer factorials
-    .replace(/sin\(/g, 'Math.sin()')
-    .replace(/cos\(/g, 'Math.cos()')
-    .replace(/tan\(/g, 'Math.tan()')
-    .replace(/ln\(/g, 'Math.log()')
-    .replace(/log\(/g, 'Math.log10()');
+    ..replace(/sin\(/g, 'Math.sin((Math.PI/180)*')
+.replace(/cos\(/g, 'Math.cos((Math.PI/180)*')
+.replace(/tan\(/g, 'Math.tan((Math.PI/180)*')
+    .replace(/ln\(/g, 'Math.log(')
+    .replace(/log\(/g, 'Math.log10(');
 }
 
 // Map for scientific button insertions
